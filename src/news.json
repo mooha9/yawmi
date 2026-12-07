@@ -1,91 +1,90 @@
 {
-  "date": "2026-12-06",
-  "label": "الأحد ٦ ديسمبر ٢٠٢٦ · صباحاً",
+  "date": "2026-12-07",
+  "label": "الاثنين ٧ ديسمبر ٢٠٢٦ · صباحاً",
   "markets": [
     {
       "k": "sa",
       "name": "السوق السعودي",
-      "headline": "تاسي يستأنف تداولاته اليوم الأحد بعد إغلاقه الخميس عند أعلى مستوى له في ١٢ جلسة، وسط تهدئة نسبية في أسواق الكريبتو والذكاء الاصطناعي بعد بيان مشترك من أنثروبيك وOpenAI",
+      "headline": "تاسي يغلق جلسة الأحد منخفضاً ٠٫٣٪ إلى ١٠٬١٩٠ نقطة بأدنى سيولة منذ يناير، وسط ذعر عالمي في أسواق العملات الرقمية على خلفية مخاوف من قدرة الحوسبة الكمية على كسر التشفير",
       "figures": [
-        ["تاسي", "١٠٬٢٢٣٫٧٦", "+٠٫١٥٪"]
+        ["تاسي", "١٠٬١٩٠", "−٠٫٣٪"]
       ],
       "points": [
-        "أغلق تاسي جلسة الخميس ٣ ديسمبر مرتفعاً ١٥٫٢٢ نقطة (+٠٫١٥٪) عند ١٠٬٢٢٣٫٧٦ نقطة، في أعلى إغلاق له منذ ١٢ جلسة، بحسب Arab News؛ وبقي ذلك آخر إغلاق له خلال عطلة الجمعة والسبت.",
-        "يستأنف تاسي تداولاته اليوم الأحد ٦ ديسمبر عند العاشرة صباحاً بتوقيت الرياض، بعد عطلة نهاية الأسبوع المعتادة للسوق.",
-        "عالمياً، هدأت حدة الهزة التي ضربت الأسواق الجمعة بعد أن أصدرت أنثروبيك وOpenAI بياناً مشتركاً السبت ٥ ديسمبر أكدتا فيه أن ثغرات تشفير رصدتها نماذجهما غير المعلنة لا تمثل خطراً فورياً وواسعاً على الجمهور، بحسب CoinDesk.",
-        "تبع ذلك ارتداد بيتكوين إلى نحو ٤٤٬٦٠٠ دولار بعد خسارته نحو ٢٥٪ خلال الأسبوع، بينما كانت وول ستريت قد أنهت الجمعة أسوأ جلسة لها منذ أسابيع بقيادة بيع مكثف في أسهم الذكاء الاصطناعي، بحسب فوربس.",
-        "يترقب المستثمرون اجتماع الاحتياطي الفيدرالي الأمريكي يومي ٩ و١٠ ديسمبر، حيث تُسعّر الأسواق احتمال رفع الفائدة ربع نقطة بنسبة تقارب ٩٧٪ بحسب أدوات CME FedWatch، وسط استمرار الضغوط التضخمية."
+        "أغلق تاسي جلسة الأحد ٦ ديسمبر منخفضاً ٣٤ نقطة (−٠٫٣٪) عند ١٠٬١٩٠ نقطة، بتداول تراوح بين ١٠٬٢٣٨ و١٠٬١٧٥ نقطة، وبسيولة بلغت نحو ١٫٨ مليار ريال وهي الأدنى منذ يناير، بحسب أرقام.",
+        "جاء التراجع مترافقاً مع ذعر عالمي ضرب أسواق العملات الرقمية بعد مخاوف متجددة من قدرة الحوسبة الكمية على كسر تشفير البيتكوين، دفعت بيتكوين للتراجع إلى نحو ٤١٬٠٠٠ دولار يوم السبت قبل أن يرتد جزئياً، بحسب CoinDesk.",
+        "يستأنف تاسي تداولاته اليوم الاثنين ٧ ديسمبر عند العاشرة صباحاً بتوقيت الرياض.",
+        "يترقب المستثمرون اجتماع الاحتياطي الفيدرالي الأمريكي الأربعاء والخميس (٩-١٠ ديسمبر)، حيث تُسعّر الأسواق احتمال رفع الفائدة ربع نقطة بنسبة تقارب ٩٣ إلى ٩٥٪ بحسب تقارير متعددة.",
+        "تراجعت وول ستريت الجمعة في أسوأ جلسة لها منذ أسابيع بقيادة بيع مكثف في أسهم الذكاء الاصطناعي، وهو ما ينعكس غالباً على معنويات المستثمرين في تاسي."
       ],
-      "watch": "راقب جلسة تاسي اليوم الأحد لمعرفة ما إذا كان الهدوء النسبي في أسواق الكريبتو والذكاء الاصطناعي سينعكس إيجاباً على المؤشر، إلى جانب أي تأثير مبكر لترقب اجتماع الفيدرالي الأسبوع المقبل.",
+      "watch": "راقب ما إذا سيستمر الضغط على تاسي اليوم الاثنين مع تواصل الذعر في أسواق الكريبتو، وأي مؤشرات مبكرة قبل اجتماع الفيدرالي الأربعاء والخميس.",
       "sources": [
-        ["Arab News · Closing Bell: Saudi stocks edge higher, Tadawul closes at 10,224", "https://www.arabnews.com/finance/closing-bell-saudi-stocks-edge-higher-tadawul-closes-at-10224-3015079"],
-        ["CoinDesk · Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat", "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"],
-        ["Forbes · AI stocks slide and Nasdaq futures fall after report of OpenAI's revenue woes", "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/"]
+        ["Argaam · TASI falls 0.3% to 10,190 pts, turnover hits lowest since January", "https://www.argaam.com/en/market-daily-report/3/63711"],
+        ["CoinDesk · Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week", "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"],
+        ["TLDR Daily News · Fed Rate Hike Expected as AI Concerns and Weak Jobs Data Weigh on Markets", "https://tldrdailynews.com/news/business/business/fed-rate-hike-expected-as-ai-concerns-and-weak-jobs-data-weigh-on-markets-d9mq2slqs7"]
       ]
     },
     {
       "k": "us",
       "name": "السوق الأمريكي",
-      "headline": "الأسهم الأمريكية تغلق الجمعة أسوأ جلسة لها منذ أسابيع بقيادة بيع مكثف في أسهم الذكاء الاصطناعي وسط مخاوف من إيرادات OpenAI، قبل اجتماع مرتقب للفيدرالي الأسبوع المقبل",
+      "headline": "الأسواق الأمريكية مغلقة بعد عطلة نهاية الأسبوع إثر جلسة جمعة سلبية بقيادة بيع أسهم الذكاء الاصطناعي، وعقود المؤشرات الآجلة تتراجع صباح الاثنين قبل اجتماع الفيدرالي الأربعاء والخميس",
       "figures": [
         ["داو جونز", "٥٠٬٧٦٠٫٧٩", "−٠٫٨٪"],
         ["ناسداك", "٢٤٬١٨٦٫٧٨", "−٢٫٤٪"],
         ["S&P 500", "٧٬٢٩٧٫٠٧", "−١٫٥٪"]
       ],
       "points": [
-        "أغلق داو جونز جلسة الجمعة ٤ ديسمبر متراجعاً ٣٩٦٫٠٨ نقطة (−٠٫٨٪) عند ٥٠٬٧٦٠٫٧٩ نقطة، بحسب تقرير أسوشيتد برس الذي نشرته عدة صحف أمريكية.",
-        "تهاوى ناسداك ٥٨٦٫٢٤ نقطة (−٢٫٤٪) إلى ٢٤٬١٨٦٫٧٨ نقطة، وتراجع S&P 500 ١٠٨٫٩١ نقطة (−١٫٥٪) إلى ٧٬٢٩٧٫٠٧ نقطة، في أسوأ جلسة للمؤشرين منذ عدة أسابيع.",
-        "جاء التراجع بقيادة بيع مكثف في أسهم الذكاء الاصطناعي الكبرى، بعد أن ربط تقرير لفوربس الجمعة بين تراجع عقود ناسداك الآجلة ومخاوف متجددة من ضعف نمو إيرادات OpenAI وتقييمات القطاع المرتفعة.",
-        "الأسواق الأمريكية مغلقة اليوم الأحد؛ ويترقب المستثمرون اجتماع الفيدرالي يومي ٩ و١٠ ديسمبر، حيث تُسعّر الأسواق احتمال رفع الفائدة ربع نقطة بنسبة تقارب ٩٧٪ بحسب أدوات CME FedWatch، بعد أن ثبّت الفيدرالي الفائدة بين ٣٫٧٥٪ و٤٪ بتصويت ١٠ مقابل ٢ في اجتماعه السابق ٢٨ أكتوبر.",
-        "يبقى إنفيديا في دائرة الضوء وسط تحقيق هيئة الأوراق المالية الأمريكية (SEC) في حساباتها وتداعيات استقالة الرئيس التنفيذي السابق جنسن هوانغ، بعد جلسة استماعه أمام لجنة البنوك بمجلس الشيوخ الخميس ٣ ديسمبر حول تهريب رقائق الشركة إلى الصين."
+        "أغلق داو جونز جلسة الجمعة ٤ ديسمبر منخفضاً ٣٩٦٫٠٨ نقطة (−٠٫٨٪) عند ٥٠٬٧٦٠٫٧٩ نقطة، بحسب تقرير أسوشيتد برس.",
+        "تهاوى ناسداك ٥٨٦٫٢٤ نقطة (−٢٫٤٪) إلى ٢٤٬١٨٦٫٧٨ نقطة، وتراجع S&P 500 ١٠٨٫٩١ نقطة (−١٫٥٪) إلى ٧٬٢٩٧٫٠٧ نقطة، في أسوأ جلسة للمؤشرين منذ أسابيع، بقيادة تراجع إنفيديا نحو ٧٫٨٪.",
+        "جاء ضعف تقرير سوق العمل الأمريكي لشهر نوفمبر عاملاً مهدئاً لمخاوف رفع الفائدة في سوق السندات، لكنه أثار تساؤلات عن متانة الاقتصاد، بحسب أسوشيتد برس.",
+        "الأسواق الأمريكية مغلقة اليوم الاثنين صباحاً بتوقيت الرياض وتفتح مساءً بتوقيتها؛ وتراجعت عقود المؤشرات الآجلة مطلع الأسبوع وسط ترقب اجتماع الفيدرالي الأربعاء والخميس (٩-١٠ ديسمبر)، حيث تُسعّر الأسواق احتمال رفع الفائدة ربع نقطة بنسبة تقارب ٩٣ إلى ٩٥٪.",
+        "يترقب المستثمرون أيضاً بيانات تضخم نوفمبر الخميس، ومؤتمراً صحفياً لرئيس الفيدرالي كيفن وارش الأربعاء يتضمن تحديث مسار الفائدة لعام ٢٠٢٧."
       ],
-      "watch": "راقب ما إذا كانت موجة بيع أسهم الذكاء الاصطناعي ستمتد إلى افتتاح الأسبوع الاثنين، وسط ترقب متصاعد لاجتماع الفيدرالي يومي ٩ و١٠ ديسمبر وأي مؤشرات على اتجاه الفائدة.",
+      "watch": "راقب افتتاح وول ستريت مساء الاثنين بتوقيت الرياض بعد تداول آجل سلبي، وأي مؤشرات جديدة قبل اجتماع الفيدرالي الأربعاء والخميس.",
       "sources": [
         ["Seattle Times (AP) · How major US stock indexes fared Friday 12/4/2026", "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-4-2026/"],
-        ["Forbes · AI stocks slide and Nasdaq futures fall after report of OpenAI's revenue woes", "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/"],
-        ["FinScans · Nasdaq Futures Slump 2.11% as AI Jitters and Fed Rate Hike Fears Intensify", "https://finscans.com/news/2026/12/04/nasdaq-futures-slump-211-as-ai-jitters-and-fed-rate-hike"]
+        ["TLDR Daily News · Fed Rate Hike Expected as AI Concerns and Weak Jobs Data Weigh on Markets", "https://tldrdailynews.com/news/business/business/fed-rate-hike-expected-as-ai-concerns-and-weak-jobs-data-weigh-on-markets-d9mq2slqs7"],
+        ["Archynewsy · Nasdaq Futures Slip as Traders Eye Fed Rate Decision and AI Trade Doubts", "https://www.archynewsy.com/nasdaq-futures-slip-as-traders-eye-fed-rate-decision-and-ai-trade-doubts/"]
       ]
     },
     {
       "k": "crypto",
       "name": "الكريبتو",
-      "headline": "بيتكوين يرتد إلى نحو ٤٤٬٦٠٠ دولار بعد خسارته نحو ربع قيمته خلال الأسبوع، إثر بيان مشترك من أنثروبيك وOpenAI يؤكد أن ثغرات التشفير التي رصدتها نماذجهما غير المعلنة ليست خطراً فورياً",
+      "headline": "بيتكوين يتماسك قرب ٤٤٬٩٠٠ دولار بعد تراجعه إلى نحو ٤١٬٠٠٠ دولار السبت، ومؤشر خوفه يسجل أعلى مستوى قياسي يتجاوز أزمة FTX، وسط مخاوف من قدرة الحوسبة الكمية على كسر تشفير العملات الرقمية",
       "figures": [
-        ["بيتكوين", "٤٣٬٣٢٥ $", "مستقر"]
+        ["بيتكوين", "٤٤٬٩٠٠ $", "مستقر"]
       ],
       "points": [
-        "تداول بيتكوين عند نحو ٤٣٬٣٢٥ دولاراً مساء الجمعة ٤ ديسمبر (فجر السبت بتوقيت الرياض)، بحسب بيانات CoinDesk، في حركة شبه مستقرة بعد تقلبات حادة في الأيام السابقة.",
-        "ارتد بيتكوين إلى نحو ٤٤٬٦٠٠ دولار يوم السبت ٥ ديسمبر بعد أن خسر نحو ٢٥٪ من قيمته خلال الأسبوع، وذلك بعد بيان مشترك من أنثروبيك وOpenAI أكدا فيه أن الثغرات التشفيرية التي رصدتها نماذجهما غير المعلنة لا تمثل خطراً فورياً وواسعاً على الجمهور، بحسب CoinDesk.",
-        "أوضح البيان أن الشركتين تسرّعان نقل أنظمتهما إلى تشفير مقاوم للحوسبة الكمية إلى النصف الأول من ٢٠٢٧ بدل الموعد السابق، وأن الثغرات لا تمس معايير NIST الجديدة للتشفير الكمي، بحسب Bitcoin Magazine.",
-        "آخر رقم مؤكد لإيثيريوم يبقى ١٬٥٢٦٫٠٧ دولاراً (−٨٫٨٨٪) من صباح الخميس ٣ ديسمبر بحسب Fortune؛ لم أعثر على رقم موثوق أحدث له صباح الأحد.",
-        "لا يزال بيتكوين أقل بكثير من مستوياته قبل موجة البيع التي بدأت مطلع الأسبوع عقب تحذير مشترك من وكالة الأمن القومي الأمريكية (NSA) وCISA من ضرورة تسريع التحول إلى تشفير مقاوم للحوسبة الكمية."
+        "تداول بيتكوين عند نحو ٤٤٬٩٠٠ دولار بحسب تقرير CoinDesk الصادر السبت ٦ ديسمبر، بعد أن سجل أدنى مستوى له عند نحو ٤١٬٠٠٠ دولار يوم السبت ٥ ديسمبر.",
+        "بلغ مؤشر خوف بيتكوين (BVIV) أعلى مستوى قياسي له هذا الأسبوع، متجاوزاً مستوياته خلال انهيار FTX عام ٢٠٢٢، بحسب CoinDesk.",
+        "يعود الهبوط الحاد إلى مخاوف متجددة من قدرة الحوسبة الكمية على كسر تشفير العملات الرقمية، بعد تحذيرات سابقة من وكالة الأمن القومي الأمريكية (NSA).",
+        "آخر رقم مؤكد لإيثيريوم ١٬٣٩٠٫٤٤ دولاراً، بحسب صفحة أسعار CoinDesk عند منتصف ليل السبت ٦ ديسمبر بتوقيت شرق أمريكا؛ لم أعثر على رقم أحدث موثوق له.",
+        "أعلنت أنثروبيك وOpenAI أن نماذج ذكاء اصطناعي غير معلنة لديهما رصدت ثغرات في بعض أساليب التشفير الكلاسيكي، وأنهما تسرّعان تحول أنظمتهما الحساسة إلى تشفير مقاوم للحوسبة الكمية إلى النصف الأول من ٢٠٢٧."
       ],
-      "watch": "راقب ما إذا كان الهدوء الذي بثه بيان أنثروبيك وOpenAI سيصمد، أو يتجدد الضغط على بيتكوين وإيثيريوم مع اقتراب اجتماع الفيدرالي الأسبوع المقبل.",
+      "watch": "راقب ما إذا سيصمد تماسك بيتكوين فوق ٤٤٬٠٠٠ دولار أو يتجدد الذعر مع استمرار الحديث عن مخاطر الحوسبة الكمية.",
       "sources": [
-        ["CoinDesk · Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat", "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"],
-        ["Bitcoin Magazine · Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat", "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"],
-        ["Fortune · Price of ethereum 12/03/2026", "https://fortune.com/article/price-of-ethereum-12-03-2026/"],
-        ["CoinDesk · U.S. urges faster adoption of quantum-resistant encryption, bitcoin crashes to $52,000", "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"]
+        ["CoinDesk · Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week", "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"],
+        ["CoinDesk · Ethereum price today, ETH to USD live price", "https://www.coindesk.com/price/ethereum"],
+        ["Al Jazeera · OpenAI, Anthropic say speeding up efforts to upgrade encryption systems", "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"]
       ]
     }
   ],
   "ai": {
-    "headline": "أنثروبيك وOpenAI تؤكدان أن ثغرات تشفير رصدتها نماذجهما غير المعلنة لا تهدد الجمهور فوراً، فيما تسرّعان التحول إلى تشفير مقاوم للحوسبة الكمية إلى ٢٠٢٧ وسط بيع مكثف في أسهم الذكاء الاصطناعي بوول ستريت",
+    "headline": "أنثروبيك وOpenAI تقودان مع ٧ شركات تقنية كبرى بياناً يدعو لتسريع التبني العالمي لتشفير ما بعد الكم، فيما يتواصل الذعر في أسواق الكريبتو وتحذر CISA والـFBI من هجمات سيبرانية مدعومة بالذكاء الاصطناعي",
     "items": [
-      ["أنثروبيك وOpenAI يرصدان ثغرات في تشفير الإنترنت", "أعلنت الشركتان السبت ٥ ديسمبر أن نماذج ذكاء اصطناعي غير معلنة لديهما عثرت كلّ على حدة على ثغرات رياضية في بعض أساليب تشفير الإنترنت، مؤكدتين أن الخطر غير فوري وغير واسع على الجمهور، وأن الثغرات لا تمس معايير NIST الجديدة للتشفير الكمي، بحسب CoinDesk وBitcoin Magazine."],
-      ["تسريع التحول إلى تشفير مقاوم للحوسبة الكمية", "رفعت الشركتان جدول نقل أنظمتهما إلى تشفير مقاوم للحوسبة الكمية إلى النصف الأول من ٢٠٢٧ بدل الموعد السابق، في خطوة جاءت بعد أسبوع من تحذير مشترك من NSA وCISA دفع بيتكوين لخسارة نحو ربع قيمته، بحسب Bitcoin Magazine."],
-      ["ارتداد أسواق الكريبتو عقب البيان", "تبع صدور البيان ارتداد بيتكوين إلى نحو ٤٤٬٦٠٠ دولار بعد أسبوع من الهبوط الحاد على خلفية مخاوف كمية، بحسب CoinDesk."],
-      ["غوغل تطلق Gemini 4 Live للصوت الفوري", "كشفت غوغل عن نموذجي Gemini 4 Live وLive Translate بزمن استجابة صوتية نحو ٠٫٣٩ ثانية (أسرع ٣ مرات من سابقه) وترجمة فورية بأكثر من ٧٠ لغة، بحسب VentureBeat."],
-      ["بيع مكثف في أسهم الذكاء الاصطناعي يضرب وول ستريت", "تراجع ناسداك ٢٫٤٪ الجمعة ٤ ديسمبر في أسوأ جلسة له منذ أسابيع، وسط تقرير لفوربس ربط موجة البيع بمخاوف متجددة حول نمو إيرادات OpenAI وتقييمات قطاع الذكاء الاصطناعي المرتفعة."],
-      ["الفيدرالي الأمريكي يترقب اجتماعاً قد يشهد رفع الفائدة", "تُسعّر الأسواق احتمال رفع الفائدة ربع نقطة في اجتماع ٩ و١٠ ديسمبر بنسبة تقارب ٩٧٪ بحسب أدوات CME FedWatch، وسط تضخم مستمر وتقييمات مرتفعة لأسهم الذكاء الاصطناعي، بعد أن ثبّت الفيدرالي الفائدة بين ٣٫٧٥٪ و٤٪ في اجتماعه السابق ٢٨ أكتوبر."]
+      ["بيان مشترك من ٩ شركات تقنية لدعم تشفير ما بعد الكم", "وقّعت أمازون وأنثروبيك وآبل وكلاودفلير وغوغل وميتا ومايكروسوفت وOpenAI وOracle بياناً يحث على تبنّي معايير NIST الجديدة لتشفير ما بعد الكم بسرعة أكبر عبر الإنترنت، بحسب النص الرسمي الذي نشرته OpenAI."],
+      ["أنثروبيك وOpenAI تسرّعان تحول أنظمتهما الداخلية", "أعلنت الشركتان أن نماذج ذكاء اصطناعي غير معلنة لديهما عثرت كل على حدة على ثغرات رياضية في بعض أساليب التشفير الكلاسيكي، وأنهما تنقلان أنظمتهما الحساسة إلى تشفير مقاوم للحوسبة الكمية بحلول النصف الأول من ٢٠٢٧، مع تقييد الوصول الداخلي لهذا البحث، بحسب Cyberscoop وAl Jazeera."],
+      ["ذعر غير مسبوق في سوق الكريبتو", "دفعت مخاوف الحوسبة الكمية بيتكوين للتراجع إلى نحو ٤١٬٠٠٠ دولار السبت، ومؤشر خوفه (BVIV) لأعلى مستوى قياسي يتجاوز أزمة FTX، بحسب CoinDesk."],
+      ["DeepSeek تعدّل سياسة النماذج مفتوحة المصدر", "نشرت الشركة الصينية سياسة لإدارة المخاطر الجهازية تصنّف نماذجها الأقوى إلى ثلاث درجات خطورة، وتحجب عن النشر المفتوح أي نموذج يتجاوز حدوداً معينة دون تحليل مخاطر موثّق، مع بقاء إصداراتها الحالية متاحة للتحميل، بحسب تقارير تقنية متعددة."],
+      ["تحذيرات أمريكية من هجمات سيبرانية مدعومة بالذكاء الاصطناعي", "قالت وكالة الأمن السيبراني الأمريكية (CISA) إنها استجابت لعدد كبير من الحوادث التي تستخدم أدوات اختراق مؤتمتة بالذكاء الاصطناعي ضد وكالات فيدرالية وحكومات محلية وبنى تحتية حرجة، بعد تحذير سابق من الـFBI بشأن منصة ARTEX مفتوحة المصدر، بحسب The Record وFederal News Network."],
+      ["بيع مكثف لأسهم الذكاء الاصطناعي في وول ستريت", "تراجع ناسداك ٢٫٤٪ الجمعة في أسوأ جلسة له منذ أسابيع بقيادة إنفيديا (−٧٫٨٪)، وسط مخاوف متجددة من تقييمات قطاع الذكاء الاصطناعي المرتفعة، بحسب أسوشيتد برس."]
     ],
-    "forYou": "فكرة من موضوع اليوم: مع تسريع أنثروبيك وOpenAI تحولهما إلى تشفير مقاوم للحوسبة الكمية بحلول النصف الأول من ٢٠٢٧، يمكن لجهات سعودية كساما والهيئة الوطنية للأمن السيبراني بناء أداة ذكاء اصطناعي تفحص جاهزية البنية المالية المحلية (مثل مدى وسريع) لهذا التحول مبكراً، بدل الانتظار حتى يصبح التحديث إلزامياً عالمياً.",
+    "forYou": "فكرة من موضوع اليوم: مع تحذير CISA والـFBI من هجمات سيبرانية مؤتمتة بالذكاء الاصطناعي على البنية التحتية الحرجة، يمكن للهيئة الوطنية للأمن السيبراني بناء نظام ذكاء اصطناعي يرصد مبكراً محاولات التسلل الآلية على شبكات الطاقة والمياه والمصارف السعودية، بدل الاعتماد على الكشف اليدوي بعد وقوع الاختراق.",
     "sources": [
-      ["CoinDesk · Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat", "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"],
-      ["Bitcoin Magazine · Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat", "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"],
-      ["VentureBeat · Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x", "https://venturebeat.com/ai/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"],
-      ["Forbes · AI stocks slide and Nasdaq futures fall after report of OpenAI's revenue woes", "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/"],
-      ["NPR · Four takeaways from Nvidia CEO Jensen Huang's Senate testimony", "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"]
+      ["OpenAI · Joint statement on transition to post-quantum cryptography", "https://openai.com/index/joint-statement-post-quantum-cryptography/"],
+      ["Al Jazeera · OpenAI, Anthropic say speeding up efforts to upgrade encryption systems", "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"],
+      ["CoinDesk · Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week", "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"],
+      ["Federal News Network · CISA responding to 'numerous' AI-driven cyber incidents", "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"],
+      ["Seattle Times (AP) · How major US stock indexes fared Friday 12/4/2026", "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-4-2026/"]
     ]
   }
 }
